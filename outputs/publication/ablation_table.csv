@@ -1,0 +1,5 @@
+variant,clean_accuracy,clean_f1,shifted_accuracy,shifted_f1,model_path
+baseline,0.9735802469135802,0.972542774700077,0.7780246913580247,0.7176095094155233,outputs\publication\models\baseline_seed_42.pth
+augmentation_only,0.9795061728395061,0.9792060257411025,0.9249382716049382,0.9251520999946313,outputs\publication\models\augmentation_only_seed_42.pth
+attention_only,0.980246913580247,0.9795913860265353,0.7871604938271605,0.7290942022971025,outputs\publication\models\attention_only_seed_42.pth
+full_model,0.980246913580247,0.9799000158400245,0.9493827160493827,0.9501059118252678,outputs\publication\models\full_model_seed_42.pth

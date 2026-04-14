@@ -1,0 +1,49 @@
+{
+  "config": {
+    "seed": 42,
+    "device": "cuda",
+    "batch_size": 32,
+    "image_size": 224,
+    "baseline_epochs": 5,
+    "robust_epochs": 5,
+    "learning_rate": 0.0001,
+    "lambda_attention": 0.05,
+    "split": "70/15/15"
+  },
+  "baseline": {
+    "test_clean": {
+      "accuracy": 0.9785185185185186,
+      "precision_macro": 0.977703952967088,
+      "recall_macro": 0.9779152186078504,
+      "f1_macro": 0.9777282240760933
+    },
+    "test_shifted": {
+      "accuracy": 0.7881481481481482,
+      "precision_macro": 0.7997520398859292,
+      "recall_macro": 0.7896159727556638,
+      "f1_macro": 0.7324833243918099
+    },
+    "xai": {
+      "faithfulness_mean_drop": 5.698719649314881,
+      "sensitivity_mean_abs_diff": 0.20943706370890142
+    }
+  },
+  "robust": {
+    "test_clean": {
+      "accuracy": 0.9728395061728395,
+      "precision_macro": 0.9731670327632376,
+      "recall_macro": 0.9722410316325485,
+      "f1_macro": 0.9725514744103114
+    },
+    "test_shifted": {
+      "accuracy": 0.8930864197530864,
+      "precision_macro": 0.9211456498771824,
+      "recall_macro": 0.8976280602901655,
+      "f1_macro": 0.8890860745319966
+    },
+    "xai": {
+      "faithfulness_mean_drop": 5.933103104829788,
+      "sensitivity_mean_abs_diff": 0.11675740789622069
+    }
+  }
+}
