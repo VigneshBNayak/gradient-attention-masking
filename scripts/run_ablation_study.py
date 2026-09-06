@@ -10,8 +10,8 @@ SRC_DIR = PROJECT_ROOT / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
-from spurious_satellite.config import ExperimentConfig
-from spurious_satellite.experiments import run_publication_study
+from spurious_satellite.config import ExperimentConfig  # type: ignore
+from spurious_satellite.experiments import run_publication_study  # type: ignore
 
 
 def parse_args() -> argparse.Namespace:
